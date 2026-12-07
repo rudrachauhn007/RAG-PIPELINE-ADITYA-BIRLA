@@ -287,10 +287,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-## 🤝 Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add papers, improve pipelines, and submit pull requests.
-
 ---
 
 <div align="center">
@@ -298,5 +294,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add papers, improve pipelines,
 Built with ❤️ for the NLP / AI research community
 
 </div>
-#   R A G - P I P E L I N E - A D I T Y A - B I R L A  
- 
